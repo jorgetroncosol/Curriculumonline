@@ -1,286 +1,125 @@
 #
-# Be aware that even a small syntax error here can lead to failures in output.
+# Archivo de configuración YAML completo - Jorge Antonio Troncoso López
 #
 
 sidebar:
-  position: right # position of the sidebar : left or right
-  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-  education: True # set to False if you want education in main section instead of in sidebar
+  position: right
+  about: true
+  education: true
 
-  # Profile information
+  # Información de Perfil
   name: Jorge Antonio Troncoso López
-  tagline: Lider de RRHH
-  avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  tagline: Consultor en Talento Ágil | Estratega Industrial-Humano
+  avatar: profile.png 
 
-  # Sidebar links
+  # Enlaces de contacto y redes
   email: director@talentosagiles.com.mx
-  phone: 012 345 6789
-  timezone: America/Cancun # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
-  citizenship:
-  website: https://example.com/ # Include the full website URL, including "http://" or "https://".
-  linkedin: alandoe
-  xing: alandoe
-  github: jekyll
-  telegram: # add your nickname without '@' sign
-  gitlab:
-  bitbucket:
-  bluesky: '@jekyllrb.bsky.social' # Specify your full Bluesky handle
-  twitter: '@jekyllrb'
-  stack-overflow: # Number/Username, e.g. 123456/alandoe
-  codewars:
-  goodreads: # Number-Username, e.g. 123456-alandoe
-  mastodon: # Please include your full Mastodon link here.
-  hackerrank: # Please provide your HackerRank username.
-  leetcode: # Please provide your LeetCode username.
-  pdf: # Add a PDF link here if you want to include a PDF custom version in your resume.
+  phone: "012 345 6789" # Actualizar con tu número preferido
+  timezone: "America/Asuncion" # Según tu preferencia registrada
+  website: "https://jorge-antonio-troncoso-lopez.link"
+  linkedin: "jorgetroncosol"
+  twitter: "@jorgetroncosolz"
+  github: 
+  bluesky: 
 
   languages:
-    title: Languages
+    title: Idiomas
     info:
-    - idiom: English
-      level: Native
-
-    - idiom: French
-      level: Professional
-
-    - idiom: Spanish
-      level: Professional
+      - idiom: Español
+        level: Nativo
+      - idiom: Inglés
+        level: Profesional
 
   interests:
-    title: Interests
+    title: Intereses
     info:
-    - item: Climbing
-      link:
-
-
-    - item: Snowboarding
-      link:
-
-
-    - item: Cooking
-      link:
-
+      - item: Viajes de aventura
+        link:
+      - item: Talleres y Aprendizaje Continuo
+        link:
+      - item: Inteligencia Artificial en Negocios
+        link:
 
 career-profile:
-  title: Career Profile
+  title: Perfil Profesional
   summary: |
-    Summarise your career here lorem ipsum dolor sit amet, consectetuer
-    adipiscing elit. You can [download this free resume/CV template here]().
-    Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
-    penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-    Donec quam felis, ultricies nec, pellentesque eu.
-    Second paragraph if required.
+    Líder de Recursos Humanos y Estratega con más de 20 años de experiencia integrando la precisión de la **Contaduría** con la profundidad del **Comportamiento Humano**. Fundador de **Talentos Ágiles Consultoría**, enfocado en que cada SER encuentre su "porqué" y desarrolle su máximo potencial. 
+    
+    Creador del sistema **Industrial-Humano™**, un enfoque de gestión que equilibra la ingeniería de procesos con una cultura organizacional empática y de alto rendimiento. Especialista en la formalización de PyMEs industriales para el sector nearshoring.
+
 education:
-  title: Education
+  title: Educación
   info:
-  - degree: MSc in Computer Science
-    university: University of London
-    time: 2011 - 2012
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - degree: BSc in Applied Mathematics
-    university: Bristol University
-    time: 2007 - 2011
-    details: |
-      Describe your study here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-      sociis natoque penatibus et magnis dis parturient montes, nascetur
-      ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-      pretium quis, sem.
-        - Bullet point
-        - Bullet point
+    - degree: Especialista en Comportamiento Humano
+      university: Institución de Especialidad
+      time: 
+      details: |
+        Enfoque en la integración de dinámicas conductuales en entornos corporativos.
+    - degree: Contador Público
+      university: Institución Universitaria
+      time: 
+      details: |
+        Base analítica y financiera aplicada a la gestión de capital humano y rentabilidad organizacional.
 
 experiences:
-  title: Experiences
+  title: Experiencia Profesional
   info:
-  - role: Lead Developer
-    time: 2015 - Present
-    company: Startup Hubs, San Francisco
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem. Nulla consequat massa quis
-      enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
-      error sit voluptatem accusantium doloremque laudantium, totam rem
-      aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-      architecto beatae vitae dicta sunt explicabo.
-        - Bullet point
-        - Bullet point
-  - role: Senior Software Engineer
-    time: 2014 - 2015
-    company: Google, London
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
-  - role: UI Developer
-    time: 2012 - 2014
-    company: Amazon, London
-    details: |
-      Describe your role here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-      Cum sociis natoque penatibus et magnis dis parturient montes,
-      nascetur ridiculus mus. Donec quam felis, ultricies nec,
-      pellentesque eu, pretium quis, sem.
-        - Bullet point
-        - Bullet point
+    - role: Fundador y Líder de Consultoría en Talento Ágil
+      time: 2018 - Presente
+      company: Talentos Ágiles Consultoría
+      details: |
+        Liderazgo de proyectos de transformación organizacional enfocados en el desarrollo del potencial humano.
+          - Creación e implementación del **Sistema de Formalización Industrial-Humana™ (SFIH)** para la profesionalización de PyMEs.
+          - Desarrollo de estrategias de **Content OS** para el posicionamiento de marca personal y corporativa.
+          - Consultoría en cultura organizacional para sectores de retail, industrial y construcción.
+    - role: Líder de Estrategia y Formalización
+      time: 2025 - Presente
+      company: SEHE Suministros
+      details: |
+        Dirección de la institucionalización de procesos bajo la filosofía SFIH.
+          - Implementación del **Protocolo: Autopsia Sin Culpa**, transformando el manejo de errores en aprendizaje sistémico.
+          - Diseño de herramientas digitales (mini-ERP y cotizador 3D) para optimizar la operación industrial.
+          - Gestión integral del Reglamento Interior de Trabajo y cumplimiento legal-laboral.
+    - role: Consultor Senior de Capital Humano
+      time: 2004 - 2018
+      company: Trayectoria en Sectores Diversos
+      details: |
+        Especialista en la transición de empresas familiares a estructuras profesionales (Caso: Maquinados Industriales JACE).
+          - Auditoría de procesos y diseño de manuales operativos con enfoque técnico-humano.
+          - Implementación de programas de capacitación técnica y liderazgo.
 
 certifications:
-  title: Certifications
+  title: Certificaciones
   list:
-  - name: CV Builder
-    start: 2020
-    end: 2021
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.google.com
-    credentialname: Google
-    details: |
-      Details about cert. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
-
-      Second paragraph. Sed eleifend enim ante, vitae efficitur purus
-      fringilla vel. Ut euismod, sem sed vulputate venenatis,
-      justo diam viverra velit, sed rhoncus leo leo eu justo.
-      Suspendisse placerat risus ante, sed porta nisi blandit at.
-  - name: Git learning
-    start: 2019
-    end:
-    organization: Microsoft
-    credentialid: 111-222
-    credentialurl: www.github.com
-    credentialname: Github
-    details: |
-      Older certification. Lorem ipsum dolor sit amet, consectetur
-      adipiscing elit.
-      Nullam eget orci purus. Nullam ultrices neque nibh.
-      Aenean fermentum, felis vulputate suscipit accumsan,
-      sem enim bibendum augue, sed convallis arcu lacus at dui.
-      Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-      Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-      Praesent venenatis erat non augue suscipit consectetur.
+    - name: Prompt Engineering para RRHH
+      organization: Institución de IA
+      start: 2025
+    - name: Estratega de Contenido y SEO (AEO)
+      organization: LinkedIn Learning / Certificadora
 
 projects:
-  title: Projects
-  intro: >
-    You can list your side projects in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+  title: Proyectos Estratégicos
   assignments:
-  - title: Velocity
-    link: "#hook"
-    tagline: "A responsive website template designed to help startups promote, market and sell their products."
-
-  - title: DevStudio
-    link: "#"
-    tagline: "A responsive website template designed to help web developers/designers market their services."
-
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-oss:
-  title: OSS Contributions
-  intro: >
-    You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-  contributions:
-  - title: Tempo
-    link: "#"
-    tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-  - title: Atom
-    link: "#"
-    tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-  - title: Delta
-    link: "#"
-    tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-publications:
-  title: Publications
-  intro: |
-    You can list your publications in this section. Lorem ipsum dolor sit
-    amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-    bibendum fringilla a eu lectus.
-  papers:
-  - title: The Art of Computer Programming
-    link: "#"
-    authors: Donald E. Knuth
-    conference: Addison-Wesley, 1968
-
-  - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-    link: "#"
-    authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-    conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-
-  - title: A syntax directed compiler for Algol 60
-    link: "#"
-    authors: Edgar T. Irons
-    conference: "Comm. ACM 4 (1961), 51–55"
-
-recommendations:
-  title: Recommendations
-  list:
-  - person: Yareli Perez
-    email: perezyareli@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      Alan Doe is a super employee!
-  - person: Lara Henderson
-    email: larah@example.com
-    phone: 012 345 6789
-    role: General Director at example.com
-    recommendation: |
-      I would like to work with Alan Doe again!
-
-      He is a great employee!
+    - title: "Sistema SFIH™"
+      tagline: "Modelo de formalización industrial para PyMEs competitivas en el mercado global."
+    - title: "Protocolo Autopsia Sin Culpa"
+      tagline: "Metodología de análisis de causa raíz para culturas de cero culpa."
+    - title: "Content OS Personal"
+      tagline: "Sistema modular de generación de contenido multiplataforma basado en IA."
 
 skills:
-  title: Skills &amp; Proficiency
-
+  title: Habilidades y Competencias
   toolset:
-  - name: Python & Django
-    level: 98%
-
-  - name: Javascript & jQuery
-    level: 98%
-
-  - name: Angular
-    level: 98%
-
-  - name: HTML5 & CSS
-    level: 95%
-
-  - name: Ruby on Rails
-    level: 85%
-
-  - name: Sketch & Photoshop
-    level: 60%
+    - name: Diseño Industrial-Humano™
+      level: 100%
+    - name: Gestión de Cultura Organizacional
+      level: 98%
+    - name: IA y Prompt Engineering (HR Tech)
+      level: 95%
+    - name: Contaduría y Finanzas de RRHH
+      level: 90%
+    - name: Estrategia SEO / AEO
+      level: 85%
 
 footer: >
-  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+  Jorge Antonio Troncoso López | Consultor en Talento Ágil | Ciudad Juárez, Chihuahua.
